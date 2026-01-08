@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8t1uml4bvgim"]
+
+[ext_resource type="Script" uid="uid://cqimvfqhgo6h8" path="res://scripts/bullet.gd" id="1_y25gk"]
+[ext_resource type="Texture2D" uid="uid://bti5v8edyxdyx" path="res://textures/tileset.png" id="2_l5glv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4wyf3"]
+radius = 8.0
+
+[node name="Bullet" type="Area2D"]
+collision_layer = 0
+script = ExtResource("1_y25gk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_l5glv")
+region_enabled = true
+region_rect = Rect2(1106, 508, 12, 12)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_4wyf3")
